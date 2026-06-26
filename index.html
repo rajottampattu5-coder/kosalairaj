@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Workshop Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>🎓 Workshop Registration System</h1>
+
+<div class="card">
+<input type="text" id="name" placeholder="Participant Name">
+<input type="email" id="email" placeholder="Email Address">
+<select id="workshop">
+<option value="">Select Workshop</option>
+<option>React JS</option>
+<option>Python</option>
+<option>Java</option>
+<option>AI & ML</option>
+<option>Web Development</option>
+</select>
+<button onclick="registerParticipant()">Register</button>
+<p id="message"></p>
+</div>
+
+<input type="text" id="search" placeholder="Search Participant..." onkeyup="searchParticipant()">
+
+<h3>Total Participants: <span id="count">0</span></h3>
+
+<table>
+<thead>
+<tr><th>#</th><th>Name</th><th>Email</th><th>Workshop</th><th>Action</th></tr>
+</thead>
+<tbody id="tableBody"></tbody>
+</table>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
